@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rolls-Royce — Strive for Perfection</title>
+    <meta
+      name="description"
+      content="Rolls-Royce Motor Cars — bespoke luxury automobiles handcrafted to perfection. Discover the Phantom, Ghost and Cullinan."
+    />
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-rr">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <span class="brand-mark">RR</span>Rolls-Royce
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+          <ul class="navbar-nav align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+              <a class="btn btn-gold btn-sm" href="contact.html"><span>Book a Test Drive</span></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header
+      class="hero"
+      style="background-image: url('images/hero.jpg');"
+    >
+      <div class="hero-content">
+        <span class="eyebrow">Rolls-Royce Motor Cars</span>
+        <h1>Strive for Perfection</h1>
+        <p class="lead">
+          A century of bespoke craftsmanship, engineered for those who refuse the ordinary.
+          Experience the silent authority of true luxury.
+        </p>
+        <div class="hero-actions">
+          <a href="#models" class="btn btn-gold"><span>Discover the Collection</span></a>
+          <a href="contact.html" class="btn btn-ghost">Book a Test Drive</a>
+        </div>
+      </div>
+      <a href="#models" class="scroll-cue text-decoration-none">Scroll</a>
+    </header>
+
+    <!-- Carousel -->
+    <section id="models" class="bg-ink">
+      <div class="container text-center mb-5 reveal">
+        <span class="eyebrow">The Collection</span>
+        <h2 class="section-title">Icons of Modern Luxury</h2>
+        <hr class="divider-gold" />
+        <p class="section-sub">
+          Three masterpieces. One unmistakable presence. Each Rolls-Royce is an expression of
+          individuality, bespoke to its owner.
+        </p>
+      </div>
+
+      <div
+        id="modelsCarousel"
+        class="carousel slide carousel-fade rr-carousel reveal"
+        data-bs-ride="carousel"
+        data-bs-interval="5500"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#modelsCarousel"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Phantom"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#modelsCarousel"
+            data-bs-slide-to="1"
+            aria-label="Ghost"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#modelsCarousel"
+            data-bs-slide-to="2"
+            aria-label="Cullinan"
+          ></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div
+            class="carousel-item active"
+            style="background-image: url('https://images.unsplash.com/photo-1610647752706-3bb12232b3ab?auto=format&fit=crop&w=2000&q=80');"
+          >
+            <div class="container">
+              <div class="carousel-caption">
+                <span class="eyebrow">Flagship Saloon</span>
+                <h3>Phantom</h3>
+                <p>
+                  The pinnacle of luxury. A serene sanctuary cocooning its passengers in
+                  hand-stitched leather and silent V12 power.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="carousel-item"
+            style="background-image: url('https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=2000&q=80');"
+          >
+            <div class="container">
+              <div class="carousel-caption">
+                <span class="eyebrow">Post-Opulent</span>
+                <h3>Ghost</h3>
+                <p>
+                  Restraint perfected. A driver-focused expression of minimalism, sculpted in
+                  illuminated planes of light.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="carousel-item"
+            style="background-image: url('https://images.unsplash.com/photo-1612825173281-9a193378527e?auto=format&fit=crop&w=2000&q=80');"
+          >
+            <div class="container">
+              <div class="carousel-caption">
+                <span class="eyebrow">All-Terrain Luxury</span>
+                <h3>Cullinan</h3>
+                <p>
+                  Effortless everywhere. The Rolls-Royce that brings the world within reach,
+                  without compromise.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#modelsCarousel"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#modelsCarousel"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Featured Models -->
+    <section id="featured">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <span class="eyebrow">Featured Motor Cars</span>
+          <h2 class="section-title">Crafted for the Few</h2>
+          <hr class="divider-gold" />
+          <p class="section-sub">
+            Every Rolls-Royce is the result of more than 450 hours of meticulous handcraft —
+            tailored to the tastes of a single, discerning owner.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="rr-card">
+              <div class="img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1631295868786-32a3e6dafce6?auto=format&fit=crop&w=1200&q=80"
+                  alt="Rolls-Royce Phantom"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <span class="price">From £400,000</span>
+                <h4>Phantom VIII</h4>
+                <p>
+                  The defining Rolls-Royce. A magic-carpet ride beneath a Starlight Headliner of
+                  1,340 hand-placed fibre-optic lights.
+                </p>
+                <a href="about.html" class="card-link"
+                  >Discover <i class="bi bi-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="rr-card">
+              <div class="img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1631295868572-ca5b15dad97f?auto=format&fit=crop&w=1200&q=80"
+                  alt="Rolls-Royce Ghost"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <span class="price">From £270,000</span>
+                <h4>Ghost</h4>
+                <p>
+                  Post-opulent design distilled to its essence. Twin-turbo V12 power delivered with
+                  whispered restraint.
+                </p>
+                <a href="about.html" class="card-link"
+                  >Discover <i class="bi bi-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="rr-card">
+              <div class="img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1200&q=80"
+                  alt="Rolls-Royce Cullinan"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <span class="price">From £330,000</span>
+                <h4>Cullinan</h4>
+                <p>
+                  The Rolls-Royce of SUVs. All-wheel command, all-aluminium architecture, infinite
+                  bespoke possibility.
+                </p>
+                <a href="about.html" class="card-link"
+                  >Discover <i class="bi bi-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="rr-card">
+              <div class="img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
+                  alt="Rolls-Royce Wraith"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <span class="price">From £260,000</span>
+                <h4>Wraith</h4>
+                <p>
+                  The most powerful Rolls-Royce in history. A grand tourer of dramatic fastback
+                  silhouette and unrivalled poise.
+                </p>
+                <a href="about.html" class="card-link"
+                  >Discover <i class="bi bi-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="rr-card">
+              <div class="img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=80"
+                  alt="Rolls-Royce Dawn"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <span class="price">From £290,000</span>
+                <h4>Dawn</h4>
+                <p>
+                  An open-air experience without compromise. The silken roof closes in 22 seconds
+                  in near-total silence.
+                </p>
+                <a href="about.html" class="card-link"
+                  >Discover <i class="bi bi-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="rr-card">
+              <div class="img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1200&q=80"
+                  alt="Rolls-Royce Spectre"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <span class="price">From £330,000</span>
+                <h4>Spectre</h4>
+                <p>
+                  The first fully-electric Rolls-Royce. A new chapter, written in silence and
+                  sculpted in light.
+                </p>
+                <a href="about.html" class="card-link"
+                  >Discover <i class="bi bi-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Strip -->
+    <section
+      class="bg-graphite text-center"
+      style="padding: 5rem 0;"
+    >
+      <div class="container reveal">
+        <span class="eyebrow">Begin Your Commission</span>
+        <h2 class="section-title">Your Rolls-Royce Awaits</h2>
+        <hr class="divider-gold" />
+        <p class="section-sub">
+          Reserve a private appointment with our concierge to begin specifying a motor car as
+          singular as you are.
+        </p>
+        <a href="contact.html" class="btn btn-gold"><span>Arrange a Private Viewing</span></a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-rr">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-4">
+            <div class="brand-line"><span class="text-gold">RR</span> &nbsp;Rolls-Royce</div>
+            <p class="mt-3" style="max-width: 320px;">
+              Bespoke motor cars, handcrafted in Goodwood, England. Strive for perfection in
+              everything you do.
+            </p>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h5>Explore</h5>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h5>Collection</h5>
+            <a href="index.html#models">Phantom</a>
+            <a href="index.html#models">Ghost</a>
+            <a href="index.html#models">Cullinan</a>
+            <a href="index.html#models">Spectre</a>
+          </div>
+          <div class="col-lg-3">
+            <h5>Follow</h5>
+            <div class="social-icons">
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          © <span id="year"></span> Rolls-Royce Motor Cars · Goodwood, England
+        </div>
+      </div>
+    </footer>
+
+    <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
